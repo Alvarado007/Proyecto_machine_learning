@@ -1,0 +1,16 @@
+antecedents,consequents,support,confidence,lift
+ground coriander,ground cumin,0.0053,0.595,22.161
+dried oregano,dried basil,0.0056,0.267,18.892
+dried basil,dried oregano,0.0056,0.399,18.892
+onion powder,"garlic powder, salt",0.0051,0.329,15.778
+ground nutmeg,ground cinnamon,0.0059,0.462,15.563
+sesame oil,soy sauce,0.0072,0.559,14.695
+"onion powder, salt",garlic powder,0.0051,0.673,14.323
+onion powder,garlic powder,0.0101,0.649,13.793
+"baking powder, buttermilk",baking soda,0.0058,0.788,13.082
+"eggs, salt, vanilla","baking soda, flour",0.0054,0.321,12.674
+"baking soda, eggs, flour","salt, vanilla",0.0054,0.387,12.586
+"buttermilk, eggs",baking soda,0.0051,0.755,12.541
+"flour, salt, vanilla","baking soda, sugar",0.0057,0.384,12.388
+buttermilk,"baking powder, baking soda",0.0058,0.357,12.357
+"buttermilk, sugar",baking soda,0.0055,0.736,12.211

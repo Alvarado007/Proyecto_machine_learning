@@ -1,0 +1,11 @@
+antecedents,consequents,support,confidence,lift
+"ground beef, onion",salt,0.0066,0.481,1.3
+"butter, lemon juice",salt,0.0069,0.479,1.295
+"butter, chicken broth",salt,0.0051,0.478,1.293
+"garlic cloves, tomatoes",salt,0.0053,0.475,1.285
+bay leaves,salt,0.005,0.475,1.284
+"butter, pecans",salt,0.0058,0.475,1.284
+"onion, tomatoes",salt,0.0083,0.474,1.281
+"butter, onion",salt,0.0167,0.474,1.28
+"onion, worcestershire sauce",salt,0.0058,0.472,1.275
+dried oregano,salt,0.0099,0.469,1.268

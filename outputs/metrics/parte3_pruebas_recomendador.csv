@@ -1,0 +1,17 @@
+lista_prueba,ingrediente,lift,confidence,support,regla_origen
+Italiana,garlic cloves,2.651,0.297,0.0423,{'olive oil'} -> garlic cloves
+Italiana,onion,1.99,0.338,0.0176,{'tomatoes'} -> onion
+Italiana,salt,1.159,0.429,0.0065,"{'tomatoes', 'olive oil'} -> salt"
+Mexicana,chili powder,11.101,0.336,0.0062,{'cumin'} -> chili powder
+Mexicana,garlic cloves,2.759,0.309,0.0057,{'cumin'} -> garlic cloves
+Mexicana,onion,2.292,0.389,0.0071,{'cumin'} -> onion
+Mexicana,olive oil,2.012,0.287,0.0053,{'cumin'} -> olive oil
+Mexicana,salt,1.316,0.487,0.0089,{'cumin'} -> salt
+Repostería,vanilla,7.633,0.432,0.0059,"{'flour', 'butter', 'sugar', 'eggs'} -> vanilla"
+Repostería,baking soda,6.998,0.422,0.0097,"{'flour', 'sugar', 'eggs'} -> baking soda"
+Repostería,baking powder,6.497,0.489,0.0112,"{'flour', 'sugar', 'eggs'} -> baking powder"
+Repostería,all-purpose flour,3.374,0.257,0.0073,"{'butter', 'sugar', 'eggs'} -> all-purpose flour"
+Repostería,milk,2.912,0.325,0.0086,"{'flour', 'butter', 'sugar'} -> milk"
+Asiática,olive oil,2.224,0.317,0.0246,{'garlic'} -> olive oil
+Asiática,onion,1.778,0.302,0.0234,{'garlic'} -> onion
+Asiática,salt,1.13,0.418,0.0065,{'ginger'} -> salt

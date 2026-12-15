@@ -1,0 +1,3 @@
+min_support,itemsets_apriori,tiempo_apriori_s,itemsets_fpgrowth,tiempo_fpgrowth_s
+0.015,283,0.82,283,2.8
+0.005,1545,6.44,1545,5.95

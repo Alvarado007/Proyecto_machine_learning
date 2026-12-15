@@ -1,0 +1,4 @@
+configuracion,min_support,min_confidence,itemsets_frecuentes,n_reglas,lift_max,lift_mediano
+Restrictiva,0.03,0.4,100,42,4.275,1.874
+Equilibrada,0.01,0.3,538,671,13.793,2.916
+Específica,0.005,0.25,1545,2846,22.161,3.646

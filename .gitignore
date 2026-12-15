@@ -1,0 +1,17 @@
+# Datos crudos (prohibido subir CSVs pesados al repositorio)
+data/*.csv
+data/*.zip
+
+# Entornos virtuales y caches de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db

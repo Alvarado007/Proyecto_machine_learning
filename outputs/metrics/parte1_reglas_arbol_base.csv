@@ -1,0 +1,9 @@
+regla,samples,value,clase,prob_postre
+sugar_pdv <= 62.50 AND ing_vanilla <= 0.50 AND ing_vanilla extract <= 0.50,128097,"[121247, 6850]",No Postre,0.0535
+sugar_pdv <= 62.50 AND ing_vanilla <= 0.50 AND ing_vanilla extract > 0.50,2821,"[878, 1943]",Postre,0.6888
+sugar_pdv <= 62.50 AND ing_vanilla > 0.50 AND protein_pdv <= 4.50,1940,"[216, 1724]",Postre,0.8887
+sugar_pdv <= 62.50 AND ing_vanilla > 0.50 AND protein_pdv > 4.50,1534,"[735, 799]",Postre,0.5209
+sugar_pdv > 62.50 AND protein_pdv <= 32.50 AND saturated_fat_pdv <= 10.50,11495,"[8277, 3218]",No Postre,0.2799
+sugar_pdv > 62.50 AND protein_pdv <= 32.50 AND saturated_fat_pdv > 10.50,24227,"[7649, 16578]",Postre,0.6843
+sugar_pdv > 62.50 AND protein_pdv > 32.50 AND sugar_pdv <= 294.50,8442,"[8021, 421]",No Postre,0.0499
+sugar_pdv > 62.50 AND protein_pdv > 32.50 AND sugar_pdv > 294.50,3450,"[1430, 2020]",Postre,0.5855

@@ -1,0 +1,6 @@
+cluster,cluster_nombre,calories,total_fat_pdv,sugar_pdv,sodium_pdv,protein_pdv,minutes,n_steps,n_ingredients,n_recetas,pct_recetas,rating_mean,pct_desserts,pct_healthy
+0,Platos Contundentes y Alta Energía,731.0,60.0,38.0,42.0,63.0,50.0,11.0,10.0,47899,21.05,4.585,14.29,9.3
+1,Repostería y Antojos Dulces,297.3,17.0,100.0,7.0,8.0,40.0,9.0,8.0,45301,19.91,4.596,53.51,22.21
+2,Express y Ligero,87.5,3.0,16.0,2.0,3.0,20.0,6.0,7.0,40245,17.69,4.587,19.77,26.6
+3,Cocina Diaria Salada y Balanceada,292.0,20.0,11.0,18.0,28.0,30.0,9.0,9.0,74873,32.91,4.579,1.71,14.64
+4,Cocción Lenta y Elaborada,359.0,23.0,23.0,24.0,38.0,227.5,7.0,9.0,19190,8.43,4.529,8.44,18.32

@@ -1,0 +1,26 @@
+cluster,cluster_nombre,rank,name,calories,minutes,sugar_pdv
+0,Platos Contundentes y Alta Energía,1,macaroni and beef,798.3,50,36
+0,Platos Contundentes y Alta Energía,2,finnish oven pancake  pannukakku,698.5,50,52
+0,Platos Contundentes y Alta Energía,3,warm sausage   potato salad,786.9,45,45
+0,Platos Contundentes y Alta Energía,4,colorado pie,754.5,50,42
+0,Platos Contundentes y Alta Energía,5,bolognese risotto,763.9,50,55
+1,Repostería y Antojos Dulces,1,new england yams,296.9,35,83
+1,Repostería y Antojos Dulces,2,mom s most requested chocolate pie,282.5,30,100
+1,Repostería y Antojos Dulces,3,caramel tart filling,285.8,30,107
+1,Repostería y Antojos Dulces,4,chocolate chip eggnog muffins,298.3,30,95
+1,Repostería y Antojos Dulces,5,banana surprise cupcakes,273.4,40,91
+2,Express y Ligero,1,lovely lentils  baby food,74.8,25,12
+2,Express y Ligero,2,berber carrots,78.6,20,21
+2,Express y Ligero,3,pizzelles,68.0,16,20
+2,Express y Ligero,4,green beans with lemon and browned garlic,66.0,18,16
+2,Express y Ligero,5,best gingerbread cookies,81.6,20,22
+3,Cocina Diaria Salada y Balanceada,1,tuna melt sandwiches,277.9,30,16
+3,Cocina Diaria Salada y Balanceada,2,creamed piggy spinach,250.4,35,8
+3,Cocina Diaria Salada y Balanceada,3,southwestern spinach salad,260.1,30,15
+3,Cocina Diaria Salada y Balanceada,4,tuna tarts,249.8,35,10
+3,Cocina Diaria Salada y Balanceada,5,broccolini  or broccoli  cheddar melts,244.6,30,9
+4,Cocción Lenta y Elaborada,1,mom s stew,318.1,195,31
+4,Cocción Lenta y Elaborada,2,sloppy pizza joes,314.2,280,21
+4,Cocción Lenta y Elaborada,3,the only cabbage rolls,311.0,240,38
+4,Cocción Lenta y Elaborada,4,cheesy clam chowder,356.5,190,21
+4,Cocción Lenta y Elaborada,5,tuna macaroni salad,264.2,200,29

@@ -1,0 +1,13 @@
+cocina,base,consecuente,support,confidence,lift
+italian,tomatoes,olive oil,0.045,0.511,1.308
+italian,tomatoes,garlic cloves,0.03,0.339,1.28
+italian,tomatoes,salt,0.036,0.409,1.086
+italian,tomatoes,parmesan cheese,0.028,0.32,0.941
+italian,garlic,onion,0.05,0.307,1.379
+italian,garlic,olive oil,0.085,0.525,1.344
+italian,garlic,parmesan cheese,0.066,0.408,1.199
+italian,garlic,salt,0.063,0.389,1.031
+mexican,tomatoes,onion,0.062,0.416,1.376
+mexican,tomatoes,salt,0.063,0.426,1.19
+mexican,garlic,onion,0.05,0.447,1.479
+mexican,garlic,salt,0.049,0.442,1.234

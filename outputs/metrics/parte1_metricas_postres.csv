@@ -1,0 +1,2 @@
+best_max_depth,best_min_samples_leaf,best_criterion,cv_f1,test_accuracy,test_precision_postre,test_recall_postre,test_f1_postre
+16,10,gini,0.7697,0.9142,0.766,0.7696,0.7678
